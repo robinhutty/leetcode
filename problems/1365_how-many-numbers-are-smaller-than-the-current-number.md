@@ -27,11 +27,11 @@ Output: `[0,0,0,0]`
 * `2 <= nums.length <= 500`
 * `0 <= nums[i] <= 100`
 
-## Topics
+Topics: Array, Hash Table, Sorting
 
 ## My solutions
 
-* [golang](../solutions/golang/1365_smaller-than-current.go)
-* [python](../solutions/python/1365_smaller-than-current.py)
+* [golang](../solutions/golang/1365_how-many-numbers-are-smaller-than-the-current-number.go)
+* [python](../solutions/python/1365_how-many-numbers-are-smaller-than-the-current-number.py)
 
 ## See Also

@@ -43,7 +43,7 @@ Output: `false`
 * `s` does not contain any leading or trailing spaces.
 * All the words in s are separated by a single space.
 
-Topics: Array, Hash Table, Bit Manipulation, Sorting
+Topics: Hash Table, String
 
 ## My solutions
 
