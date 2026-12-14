@@ -1,0 +1,6 @@
+# See https://github.com/DavidAnson/markdownlint-cli2 for configuration help
+
+default: true
+ignore_front_matter: true
+MD013:
+  line_length: 240

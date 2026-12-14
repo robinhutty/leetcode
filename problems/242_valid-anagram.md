@@ -14,7 +14,6 @@ Input: `s = "rat"`, `t = "car"`
 
 Output: `false`
 
-
 ## Constraints
 
 * `1 <= s.length, t.length <= 5 * 10^4`

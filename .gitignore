@@ -1,0 +1,11 @@
+.DS_Store
+.vscode
+
+.ruff_cache/
+
+## Python
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+.venv
+venv

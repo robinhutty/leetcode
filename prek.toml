@@ -1,0 +1,48 @@
+# Configuration file for `prek`, a git hook framework written in Rust.
+# See https://prek.j178.dev for more information.
+#:schema https://www.schemastore.org/prek.json
+
+# NOTE: when changing this configuration file, validate with `prek validate-config prek.toml`
+
+# TODO: Consider `fail_fast = true`
+
+[[repos]]
+repo = "https://github.com/DavidAnson/markdownlint-cli2"
+rev = "v0.24.2"
+hooks = [
+  { id = "markdownlint-cli2", args = ["--fix"] },
+]
+
+[[repos]]
+repo = "https://github.com/astral-sh/ruff-pre-commit"
+rev = "v0.17.7"
+hooks = [
+  # Run the linter.
+  { id = "ruff-check" },
+  # { id = "ruff-check", args = [ "--fix"] },
+  # Run the formatter.
+  { id = "ruff-format" },
+]
+
+[[repos]]
+repo = "builtin"
+hooks = [
+    { id = "trailing-whitespace",
+        exclude = { glob = "CHANGELOG.md" },
+        args = ["--markdown-linebreak-ext=md"]
+    },
+    { id = "end-of-file-fixer" },
+    { id = "mixed-line-ending", args = ["--fix=lf"] },
+    { id = "check-added-large-files", args = ["--maxkb=102400"] },
+    { id = "check-toml" },
+    { id = "check-yaml" },
+    { id = "check-case-conflict" },
+    { id = "check-illegal-windows-names" },
+]
+
+# [[repos]]
+# repo = "https://github.com/pre-commit/pre-commit-hooks"
+# rev = "v6.0.0"
+# hooks = [
+#   { id = "check-yaml", language = "python" },  # Use the pinned repository implementation
+# ]

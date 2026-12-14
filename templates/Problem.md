@@ -1,4 +1,4 @@
-# <Problem Number>: <Problem Name>
+# Problem Number: Problem Name
 
 ## Example 1
 
@@ -13,8 +13,6 @@ Input: ``
 Output: ``
 
 ## Constraints
-
-
 
 Topics:
 

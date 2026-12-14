@@ -22,7 +22,6 @@ For index 4, there is a tie between the `e` at index 3 and the `e` at index 5, b
 
 The closest occurrence of `e` for index 8 is at index 6, so the distance is `abs(8 - 6) = 2`.
 
-
 ## Example 2
 
 Input: `s = "aaab"`, `c = "b"`

@@ -3,7 +3,7 @@ class Solution:
         n = len(s)
         if n == 1:
             return [0]
-        answer = [n]*n
+        answer = [n] * n
         dist = n
         for i in range(n):
             if s[i] == c:
@@ -13,7 +13,7 @@ class Solution:
             answer[i] = dist
 
         dist = n
-        for j in range(n-1, -1, -1):
+        for j in range(n - 1, -1, -1):
             if s[j] == c:
                 dist = 0
             else:
