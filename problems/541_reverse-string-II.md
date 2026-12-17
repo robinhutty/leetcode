@@ -18,9 +18,9 @@ Output: `"bacd"`
 
 ## Constraints
 
-* `1 <= s.length <= 104`
+* `1 <= s.length <= 10^4`
 * `s` consists of only lowercase English letters.
-* `1 <= k <= 104`
+* `1 <= k <= 10^4`
 
 Topics: Two pointers, String
 
